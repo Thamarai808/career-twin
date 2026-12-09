@@ -1,0 +1,23 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Logs and temporary files
+*.log
+error_log.txt
+test-smtp.js
